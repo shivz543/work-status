@@ -1,0 +1,14 @@
+{
+  "name": "team-work-status",
+  "description": "Team plugins for daily timesheets and weekly status updates",
+  "owner": {
+    "name": "Your team"
+  },
+  "plugins": [
+    {
+      "name": "work-status",
+      "source": "./",
+      "description": "Daily timesheet and weekly status from your local Claude history"
+    }
+  ]
+}

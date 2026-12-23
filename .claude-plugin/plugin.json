@@ -1,0 +1,11 @@
+{
+  "name": "work-status",
+  "displayName": "Work Status",
+  "version": "0.1.0",
+  "description": "Daily timesheet entries and a weekly status update, written from your own local Claude Code history (desktop Code tab, VS Code extension, CLI). Read only: it never submits or posts anything.",
+  "author": {
+    "name": "Your team"
+  },
+  "license": "MIT",
+  "keywords": ["timesheet", "status-report", "weekly-update", "scrum"]
+}
